@@ -105,7 +105,7 @@ function App() {
         <button type="submit" style={styles.button}>Login</button>
         <div style={{ marginTop: 20, textAlign: "center", fontSize: 14, color: "#888", borderTop: "1px solid #444", paddingTop: 15 }}>
          <p style={{ margin: 0 }}><strong>Demo Access</strong></p>
-         <p style={{ margin: "4px 0" }}>User: priyanshi | Pass: 2024bite040</p>
+         <p style={{ margin: "4px 0" }}>User: username | Pass: password</p>
         </div>
       </form>
     </div>
