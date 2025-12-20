@@ -37,7 +37,7 @@ function App() {
   // Login
   const handleLogin = e => {
     e.preventDefault();
-    if (user.username === "priyanshi" && user.password === "2024bite040") {
+    if (user.username === "username" && user.password === "password") {
       setLoggedIn(true); setLoginError(""); resetATS();
     } else setLoginError("Invalid username or password");
   };
@@ -103,6 +103,10 @@ function App() {
         <input type="password" style={styles.input} value={user.password} onChange={e => setUser(u => ({ ...u, password: e.target.value }))} required />
         {loginError && <p style={{ color: "#ff6b6b", marginBottom: 13 }}>{loginError}</p>}
         <button type="submit" style={styles.button}>Login</button>
+        <div style={{ marginTop: 20, textAlign: "center", fontSize: 14, color: "#888", borderTop: "1px solid #444", paddingTop: 15 }}>
+         <p style={{ margin: 0 }}><strong>Demo Access</strong></p>
+         <p style={{ margin: "4px 0" }}>User: priyanshi | Pass: 2024bite040</p>
+        </div>
       </form>
     </div>
   );
